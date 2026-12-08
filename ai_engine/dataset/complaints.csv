@@ -1,0 +1,16 @@
+text,category
+"There has been no water supply to our street for three days.",water_supply
+"A leaking water pipeline is flooding the road near our home.",water_supply
+"The public tap has no clean drinking water.",water_supply
+"The garbage has not been collected from our neighborhood.",sanitation
+"The open sewer drain is overflowing and causing a bad smell.",sanitation
+"Waste is piling up beside the community toilets.",sanitation
+"There are several dangerous potholes on the main road.",roads
+"The street outside our school needs repairs.",roads
+"A broken footpath is making it difficult for pedestrians.",roads
+"Our area has had a power outage since yesterday.",electricity
+"The streetlights are not working after dark.",electricity
+"A damaged transformer is causing repeated electricity cuts.",electricity
+"My pension benefit has not been credited this month.",public_services
+"I have been waiting for a ration card update from the office.",public_services
+"The local office has not issued my requested certificate.",public_services
